@@ -1,0 +1,59 @@
+---
+title: Recursos
+description: Videos, plataformas y enlaces útiles para aprender ciberseguridad.
+---
+
+# Recursos para Aprender Ciberseguridad
+
+---
+
+## Video YouTube - Temario - Gratis
+
+![Miniatura del video — Guía de aprendizaje en ciberseguridad](https://img.youtube.com/vi/fUs1LM2b3JA/mqdefault.jpg)
+
+**Duración:** Aproximadamente 1 hora
+
+**Canal:** [Xerosec](https://www.youtube.com/@Xerosec)
+
+**Título:** _Aprende Hacking Ético desde 0 GRATIS | Cómo empezar en Ciberseguridad | Guía de Aprendizaje 2025_
+
+**Enlace directo:** [Ver video en YouTube](https://www.youtube.com/watch?v=fUs1LM2b3JA&sttick=0)
+
+Temario desde cero (conceptos, virtualización, mapa de áreas). Varias secciones de estas notas siguen esa estructura.
+
+---
+
+## Academia S4vitar
+
+La **Academia S4vitar (Hack4U)** es una de las más reconocidas en el mundo hispano. Ofrece formación completa en
+**pentesting y hacking ético**, con un enfoque práctico y progresivo.
+
+![Referencia visual Hack4U / Academia
+S4vitar](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBiHVMdKP1939J-rWxQUP7QZTwXNVptFuw2Q&s)
+
+### Características principales:
+
+- Comunidad activa de ciberseguridad (la más grande en Discord).
+- Sistema de aprendizaje por niveles: cada módulo incluye **exámenes** que deben aprobarse para avanzar.
+- Enfoque teórico-práctico con **laboratorios y máquinas vulnerables**.
+- Plataforma complementaria del mismo creador, **Hack Vault**, una plataforma para practicar con entornos, para
+  prepararse para los certificados.
+- Numeroso contenido gratuito en su canal de YouTube, de **resolución de máquinas y mucho más**.
+
+**Sitio web y plataforma de práctica:** [https://hack4u.io/](https://hack4u.io/)
+
+Nota: parte de Linux/Python aquí sale de lo visto en S4vitar + apuntes propios.
+
+---
+
+## Academia Hixec
+
+![Canal Academia Hixec en YouTube](https://img.youtube.com/vi/uJicLSw1Ifo/default.jpg)
+
+La **Academia Hixec** ofrece una formación con enfoque **teórico y técnico** en áreas como **privacidad, anonimato, y
+seguridad en sistemas Windows**. Sus materiales son claros y están orientados a comprender los fundamentos de la
+ciberseguridad desde una perspectiva conceptual y profesional.
+
+**Sitio web:** [https://hixec.com/](https://hixec.com/)
+
+Nota: privacidad, anonimato y Windows se apoyan en material de Hixec + apuntes propios.

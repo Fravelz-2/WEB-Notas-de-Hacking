@@ -1,0 +1,27 @@
+{
+  "name": "web-notas-de-hacking",
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "lint:md": "markdownlint-cli2",
+    "lint:md:fix": "markdownlint-cli2 --fix",
+    "lint:links": "node scripts/linkcheck.mjs",
+    "ci:local": "pnpm lint:md && pnpm build && pnpm lint:links"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "4.3.13",
+    "@astrojs/starlight": "^0.37.6",
+    "astro": "^5.18.0"
+  },
+  "devDependencies": {
+    "linkinator": "^6.3.0",
+    "markdownlint-cli2": "^0.17.2",
+    "serve-handler": "^6.1.7",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,94 @@
+/**
+ * Paleta de colores — Notas de Hacking
+ * Referencia: GitHub Dark / Terminal
+ */
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO OSCURO
+   ═══════════════════════════════════════════════════════════════ */
+:root,
+::backdrop {
+  /* Fondos (ligeramente más separados para contraste entre paneles) */
+  --sl-color-black: #0a0e14;
+  --sl-color-gray-6: #151b24;
+  --sl-color-gray-5: #252d3a;
+  --sl-color-gray-4: #3d4654;
+  --sl-color-gray-3: #a8b4c1;
+  --sl-color-gray-2: #dde4ee;
+  --sl-color-gray-1: #f0f4fa;
+  --sl-color-white: #ffffff;
+
+  /* Enlaces y acentos (un punto más luminosos sobre fondo oscuro) */
+  --sl-color-accent-low: #1a4fbf;
+  --sl-color-accent: #6ab0ff;
+  --sl-color-accent-high: #9dceff;
+
+  /* Colores semánticos adicionales */
+  --sl-color-green: #3fb950;        /* Verde terminal */
+  --sl-color-green-low: #238636;
+  --sl-color-green-high: #56d364;
+  --sl-color-orange: #d29922;       /* Advertencias */
+  --sl-color-orange-low: #9e6a03;
+  --sl-color-orange-high: #e3b341;
+  --sl-color-red: #f85149;          /* Error / acento rojo */
+  --sl-color-red-low: #da3633;
+  --sl-color-red-high: #ff7b72;
+
+  /* Semánticos Starlight */
+  --sl-color-text: var(--sl-color-gray-2);
+  --sl-color-text-accent: var(--sl-color-accent-high);
+  --sl-color-text-invert: var(--sl-color-accent-low);
+  --sl-color-bg: var(--sl-color-black);
+  --sl-color-bg-nav: var(--sl-color-black);
+  --sl-color-bg-sidebar: var(--sl-color-gray-6);
+  --sl-color-bg-inline-code: var(--sl-color-gray-5);
+  --sl-color-bg-accent: var(--sl-color-accent-high);
+  --sl-color-hairline-light: var(--sl-color-gray-4);
+  --sl-color-hairline: var(--sl-color-gray-5);
+  --sl-color-hairline-shade: var(--sl-color-black);
+  --sl-color-backdrop-overlay: rgba(2, 6, 14, 0.88);
+
+  /* Selección: mismo acento que enlaces, sobre superficie tipo código */
+  --sl-selection-bg: color-mix(in srgb, var(--sl-color-accent) 38%, var(--sl-color-gray-5));
+  --sl-selection-color: var(--sl-color-gray-1);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   MODO CLARO — Complementario a la paleta oscura
+   ═══════════════════════════════════════════════════════════════ */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+  --sl-color-white: #06090d;
+  --sl-color-gray-1: #12161c;
+  --sl-color-gray-2: #1a222c;
+  --sl-color-gray-3: #2f3844;
+  --sl-color-gray-4: #4a5563;
+  --sl-color-gray-5: #6b7584;
+  --sl-color-gray-6: #d8dee8;
+  --sl-color-gray-7: #eef2f7;
+  --sl-color-black: #f4f7fb;
+
+  --sl-color-accent-high: #0d47b3;
+  --sl-color-accent: #0550ae;
+  --sl-color-accent-low: #cce4ff;
+
+  --sl-color-text-accent: var(--sl-color-accent);
+  --sl-color-text-invert: var(--sl-color-black);
+  --sl-color-bg-nav: var(--sl-color-gray-7);
+  --sl-color-bg-sidebar: var(--sl-color-bg);
+  --sl-color-bg-inline-code: var(--sl-color-gray-6);
+  --sl-color-bg-accent: var(--sl-color-accent);
+  --sl-color-hairline-light: #c5ced9;
+  --sl-color-hairline-shade: #b8c2cf;
+  --sl-color-backdrop-overlay: rgba(15, 20, 28, 0.65);
+
+  --sl-selection-bg: color-mix(in srgb, var(--sl-color-accent) 22%, var(--sl-color-accent-low));
+  --sl-selection-color: var(--sl-color-gray-1);
+}
+
+/* Enlaces a #anclas: scroll suave (Starlight ya pone scroll-padding en el <html> para el header) */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
