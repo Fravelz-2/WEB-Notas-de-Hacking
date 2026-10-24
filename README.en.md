@@ -27,7 +27,7 @@ A notes site built with Astro and Starlight. The collection is at [fravelz.githu
   </a>
 </p>
 
-## ✨ Features
+## Features
 
 - Markdown notes published as a site.
 - Apache-2.0 license and CI in `ci.yml`.
@@ -36,12 +36,12 @@ A notes site built with Astro and Starlight. The collection is at [fravelz.githu
 > [!NOTE]
 > The site shows the archive that is already written. It is not a board that updates itself.
 
-## 🛠️ Tech stack
+## Tech stack
 
 - **Astro and Starlight** — the notes site.
 - **pnpm** — `pnpm dev` and `pnpm build`.
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 pnpm install
@@ -51,20 +51,20 @@ pnpm dev
 > [!IMPORTANT]
 > `pnpm build` is the command that publishes the static site. CI uses `ci.yml`.
 
-## 📖 Usage
+## Usage
 
 Notes live in the repo content. `pnpm preview` serves the local build.
 
 > [!TIP]
 > `pnpm lint:md` checks Markdown before you touch a published note.
 
-## 🤝 Contributing
+## Contributing
 
 > [!CAUTION]
 > Treat it as a closed archive. Adding pages does not turn it into a new product.
 
 Repository by [FraVelz](https://github.com/FraVelz).
 
-## 📄 License
+## License
 
 Apache-2.0. The text is in [LICENSE](LICENSE).

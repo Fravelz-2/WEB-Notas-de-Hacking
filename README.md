@@ -27,7 +27,7 @@ Sitio de apuntes con Astro y Starlight. La colección está en [fravelz.github.i
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - Notas en Markdown publicadas como sitio.
 - Licencia Apache-2.0 y CI en `ci.yml`.
@@ -36,12 +36,12 @@ Sitio de apuntes con Astro y Starlight. La colección está en [fravelz.github.i
 > [!NOTE]
 > El sitio muestra el archivo que ya está escrito. No es un tablero que se actualice solo.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Astro y Starlight** — el sitio de notas.
 - **pnpm** — `pnpm dev` y `pnpm build`.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 pnpm install
@@ -51,20 +51,20 @@ pnpm dev
 > [!IMPORTANT]
 > `pnpm build` es el comando que publica el sitio estático. CI usa `ci.yml`.
 
-## 📖 Uso
+## Uso
 
 Las notas viven en el contenido del repo. `pnpm preview` sirve el build local.
 
 > [!TIP]
 > `pnpm lint:md` revisa el Markdown antes de tocar una nota publicada.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > Trátalo como archivo cerrado. Añadir páginas no lo convierte en un producto nuevo.
 
 Repositorio de [FraVelz](https://github.com/FraVelz).
 
-## 📄 Licencia
+## Licencia
 
 Apache-2.0. El texto está en [LICENSE](LICENSE).
