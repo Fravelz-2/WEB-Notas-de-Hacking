@@ -117,7 +117,12 @@ export const starlightSidebar = [
   {
     label: 'Redes',
     collapsed: false,
-    items: ['redes/teoria', 'redes/herramientas', 'redes/subnetting', 'redes/cidrshosts'],
+    items: [
+      'redes/teoria',
+      'redes/herramientas',
+      'redes/subnetting',
+      'redes/cidrshosts',
+    ],
   },
 
   {
@@ -217,4 +222,4 @@ export const starlightSidebar = [
       'otros/notasactualizacion',
     ],
   },
-];
+]

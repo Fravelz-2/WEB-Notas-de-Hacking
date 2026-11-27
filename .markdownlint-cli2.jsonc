@@ -5,6 +5,8 @@
     "!dist/**",
     "!build/**",
     "!.astro/**",
-    "!coverage/**"
-  ]
+    "!coverage/**",
+    "!README.md",
+    "!README.en.md",
+  ],
 }
